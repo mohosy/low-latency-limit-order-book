@@ -1,0 +1,10 @@
+# op,id,side,type,price_ticks,quantity
+add,b1,buy,limit,10000,8
+add,b2,buy,limit,9998,5
+add,s1,sell,limit,10005,6
+add,s2,sell,limit,10002,4
+add,m1,buy,market,0,3
+modify,b2,9999,6
+cancel,s1
+add,s3,sell,limit,10001,10
+add,b3,buy,limit,10003,12
